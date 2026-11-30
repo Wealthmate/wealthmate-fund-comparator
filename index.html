@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Fund Intelligence | WealthMate</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+  <script src="js/app.js?v=11" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="mark">W</span><div><strong>WEALTHMATE</strong><small>FUND INTELLIGENCE</small></div></div>
+  <span class="internal">BELSŐ TESZTVERZIÓ</span>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <p class="eyebrow">BEFEKTETÉSI ALAPOK • ADATELEMZÉS</p>
+    <h1>Alapok összehasonlítása</h1>
+    <p class="sub">Hasonlíts össze legfeljebb tíz befektetési alapot egységes nézetben.</p>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><div><h2>Alapok kiválasztása</h2><p>Név vagy ISIN alapján kereshetsz a betöltött adatállományban.</p></div><span id="selected-count" class="count">0 / 6 kiválasztva</span></div>
+    <div class="searchrow"><input id="fund-search" type="search" placeholder="Keresés név vagy ISIN alapján…" autocomplete="off"><button id="clear-btn" class="btn secondary">Kijelölések törlése</button></div>
+    <div id="fund-list" class="fund-list"></div>
+  </section>
+  <section class="metrics" id="metrics"></section>
+  <section class="panel">
+    <div class="panel-head"><div><h2>Teljesítmény</h2><p>A grafikon a kiválasztott alapok normalizált árfolyamát mutatja (kezdőérték = 100).</p></div>
+      <div class="period" role="group" aria-label="Grafikon időtávja">
+        <span>Időtáv:</span>
+        <div class="period-options">
+          <button type="button" class="period-btn" data-period="1m" aria-pressed="false">1 hó</button>
+          <button type="button" class="period-btn" data-period="3m" aria-pressed="false">3 hó</button>
+          <button type="button" class="period-btn" data-period="6m" aria-pressed="false">6 hó</button>
+          <button type="button" class="period-btn" data-period="ytd" aria-pressed="false">Idei év</button>
+          <button type="button" class="period-btn" data-period="1y" aria-pressed="false">1 év</button>
+          <button type="button" class="period-btn" data-period="3y" aria-pressed="false">3 év</button>
+          <button type="button" class="period-btn" data-period="5y" aria-pressed="false">5 év</button>
+          <button type="button" class="period-btn active" data-period="all" aria-pressed="true">Indulástól</button>
+        </div>
+      </div>
+    </div>
+    <div class="chartbox"><canvas id="performance-chart" aria-label="Alapok teljesítménygrafikonja"></canvas></div>
+    <p class="note" id="chart-note">A grafikon csak a helyben betöltött adatokat ábrázolja.</p>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><div><h2>Összehasonlító táblázat</h2><p>A hiányzó adatokat nem becsüljük meg.</p></div></div>
+    <div class="tablewrap"><table><thead><tr><th>Befektetési alap</th><th>ISIN</th><th>Deviza</th><th>1 év</th><th>3 év évesítve</th><th>5 év évesítve</th><th>Utolsó árfolyam</th><th>Adat dátuma</th></tr></thead><tbody id="comparison-body"></tbody></table></div>
+  </section>
+  <footer><span>Adatforrás: BAMOSZ — a végleges adatkapcsolat és felhasználási feltételek ellenőrzés alatt.</span><span id="updated">Adatállomány betöltése…</span></footer>
+</main>
+</body>
+</html>
