@@ -19,3 +19,8 @@ jobs:
 
       - name: Run BAMOSZ test
         run: python tools/convert_bamosz.py
+
+        
+      - name: Build funds preview
+        run: python tools/build_funds_preview.py
+
