@@ -107,6 +107,15 @@ def main():
     }
 
     if set(isins) != set(funds_by_isin):
+        csv_isins = set(isins)
+        json_isins = set(funds_by_isin)
+
+        print("A CSV-ben, de a JSON-ban nem szerepel:")
+        print(sorted(csv_isins - json_isins))
+
+        print("A JSON-ban, de a CSV-ben nem szerepel:")
+        print(sorted(json_isins - csv_isins))
+
         raise ValueError("A CSV és a JSON alaplistája eltér.")
 
     prices = {isin: {} for isin in isins}
