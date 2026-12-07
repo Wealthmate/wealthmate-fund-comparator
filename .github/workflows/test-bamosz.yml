@@ -1,11 +1,13 @@
-
-name: Test BAMOSZ CSV processor
+name: BAMOSZ fund data update
 
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  test:
+  update:
     runs-on: ubuntu-latest
 
     steps:
@@ -20,7 +22,13 @@ jobs:
       - name: Run BAMOSZ test
         run: python tools/convert_bamosz.py
 
-        
-      - name: Build funds preview
+      - name: Build funds JSON
         run: python tools/build_funds_preview.py
 
+      - name: Commit updated funds.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/funds.json
+          git diff --cached --quiet || git commit -m "Update BAMOSZ fund data"
+          git push
