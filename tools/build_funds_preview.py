@@ -120,9 +120,15 @@ def main():
 
     prices = {isin: {} for isin in isins}
 
-    print("CSV ADATSOROK ELLENŐRZÉSE:")
-    for debug_row in rows[4:9]:
-        print(repr(debug_row[:3]))
+    print("CSV SZERKEZET ELLENŐRZÉSE:")
+
+    for index, debug_row in enumerate(rows):
+        if debug_row and any(
+            word in debug_row[0].lower()
+            for word in ("dátum", "datum", "árfolyam")
+        ):
+            print("Talált sor:", index)
+            print(repr(debug_row[:8]))
         
     for row in rows[5:]:
         if not row or not row[0].strip():
