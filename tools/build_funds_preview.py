@@ -9,7 +9,7 @@ from pathlib import Path
 
 CSV_FILE = Path("data/bamosz.csv")
 JSON_FILE = Path("data/funds.json")
-OUTPUT_FILE = Path("data/funds-preview.json")
+OUTPUT_FILE = Path("data/funds.json")
 
 EXPECTED_FUNDS = 40
 PRECISION = Decimal("0.000001")
