@@ -120,6 +120,10 @@ def main():
 
     prices = {isin: {} for isin in isins}
 
+    print("CSV ADATSOROK ELLENŐRZÉSE:")
+    for debug_row in rows[4:9]:
+        print(repr(debug_row[:3]))
+        
     for row in rows[5:]:
         if not row or not row[0].strip():
             continue
