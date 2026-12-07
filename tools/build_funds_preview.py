@@ -107,18 +107,18 @@ def main():
     }
 
     missing_from_json = set(isins) - set(funds_by_isin)
-missing_from_csv = set(funds_by_isin) - set(isins)
+    missing_from_csv = set(funds_by_isin) - set(isins)
 
-if missing_from_json:
-    raise ValueError(
-        f"A CSV-ben szereplő alap hiányzik a JSON-ból: {sorted(missing_from_json)}"
-    )
+    if missing_from_json:
+        raise ValueError(
+            f"A CSV-ben szereplő alap hiányzik a JSON-ból: {sorted(missing_from_json)}"
+            )
 
-for isin in missing_from_csv:
-    print(f"Kihagyott, CSV-ben nem szereplő alap: {isin}")
-    funds_by_isin.pop(isin)
+    for isin in missing_from_csv:
+        print(f"Kihagyott, CSV-ben nem szereplő alap: {isin}")
+        funds_by_isin.pop(isin)
 
-prices = {isin: {} for isin in isins}
+    prices = {isin: {} for isin in isins}
 
     for row in rows[5:]:
         if not row or not row[0].strip():
