@@ -7,7 +7,7 @@ from datetime import datetime, date
 from pathlib import Path
 
 
-CSV_FILE = Path("data/bamosz.csv")
+CSV_FILE = Path("data/bamosz-download-test.csv")
 JSON_FILE = Path("data/funds.json")
 OUTPUT_FILE = Path("data/funds.json")
 
