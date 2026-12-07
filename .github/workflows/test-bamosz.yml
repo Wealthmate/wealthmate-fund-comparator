@@ -19,6 +19,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Test automatic BAMOSZ download
+        run: python tools/download_bamosz.py
+
       - name: Run BAMOSZ test
         run: python tools/convert_bamosz.py
 
