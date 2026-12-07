@@ -118,27 +118,40 @@ def main():
         print(f"Kihagyott, CSV-ben nem szereplő alap: {isin}")
         funds_by_isin.pop(isin)
 
-    prices = {isin: {} for isin in isins}
+    prices = {isin: {} for isin in isins}        
+    
+    date_header_index = next(
+        (
+            i for i, row in enumerate(rows)
+            if len(row) >= 2
+            and row[0].strip().lower() == "dátum"
+            and row[1].strip().lower() == "árfolyam"
+        ),
+        None
+    )
 
-    print("CSV SZERKEZET ELLENŐRZÉSE:")
+    if date_header_index is None:
+        raise ValueError("Nem található az árfolyamtáblázat fejléce.")
 
-    for index, debug_row in enumerate(rows):
-        if debug_row and any(
-            word in debug_row[0].lower()
-            for word in ("dátum", "datum", "árfolyam")
-        ):
-            print("Talált sor:", index)
-            print(repr(debug_row[:8]))
-        
-    for row in rows[5:]:
+    print(f"Árfolyamtáblázat kezdősora: {date_header_index}")
+
+    for row in rows[date_header_index + 1:]:
         if not row or not row[0].strip():
             continue
 
-        try:
-            current_date = datetime.strptime(
-                row[0].strip(), "%d/%m/%Y"
-            ).date()
-        except ValueError:
+        date_text = row[0].strip()
+        current_date = None
+
+        for date_format in ("%d/%m/%Y", "%Y/%m/%d"):
+            try:
+                current_date = datetime.strptime(
+                    date_text, date_format
+                ).date()
+                break
+            except ValueError:
+                continue
+
+        if current_date is None:
             continue
 
         for column, isin in enumerate(isins, start=1):
