@@ -106,19 +106,19 @@ def main():
         fund["isin"]: fund for fund in original["funds"]
     }
 
-    if set(isins) != set(funds_by_isin):
-        csv_isins = set(isins)
-        json_isins = set(funds_by_isin)
+    missing_from_json = set(isins) - set(funds_by_isin)
+missing_from_csv = set(funds_by_isin) - set(isins)
 
-        print("A CSV-ben, de a JSON-ban nem szerepel:")
-        print(sorted(csv_isins - json_isins))
+if missing_from_json:
+    raise ValueError(
+        f"A CSV-ben szereplő alap hiányzik a JSON-ból: {sorted(missing_from_json)}"
+    )
 
-        print("A JSON-ban, de a CSV-ben nem szerepel:")
-        print(sorted(json_isins - csv_isins))
+for isin in missing_from_csv:
+    print(f"Kihagyott, CSV-ben nem szereplő alap: {isin}")
+    funds_by_isin.pop(isin)
 
-        raise ValueError("A CSV és a JSON alaplistája eltér.")
-
-    prices = {isin: {} for isin in isins}
+prices = {isin: {} for isin in isins}
 
     for row in rows[5:]:
         if not row or not row[0].strip():
