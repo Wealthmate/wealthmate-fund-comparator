@@ -2,6 +2,8 @@ name: BAMOSZ fund data update
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '30 18 * * *'
 
 permissions:
   contents: write
