@@ -23,3 +23,11 @@ jobs:
       - name: Check ISIN list
         run: python tools/check_fund_list.py
 
+      - name: Check BAMOSZ prices
+        run: python tools/check_fund_prices.py
+
+      - name: Upload price check report
+        uses: actions/upload-artifact@v4
+        with:
+          name: bamosz-price-check
+          path: data/fund_price_check.csv
