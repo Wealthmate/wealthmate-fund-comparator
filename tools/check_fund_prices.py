@@ -158,10 +158,16 @@ def download_batch(batch, opener, headers):
                     f"{current_date}, {raw}"
                 )
 
-            nav = float(
-                digits[:-6] + "." + digits[-6:]
-            )
-
+            if (
+                raw.count(",") == 1
+                and len(raw.split(",")[0]) <= 2
+                and len(raw.split(",")[1]) == 6
+            ):
+                nav = float(raw.replace(",", "."))
+            else:
+                nav = float(
+                    digits[0] + "." + digits[1:].ljust(6, "0")
+                )
             if nav <= 0:
                 raise ValueError(
                     f"Nulla vagy negatív árfolyam: {isin}"
