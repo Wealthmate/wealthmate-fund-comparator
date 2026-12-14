@@ -159,7 +159,7 @@ def download_batch(batch, opener, headers):
                 )
 
             nav = float(
-                digits[0] + "." + digits[1:].ljust(6, "0")
+                digits[:-6] + "." + digits[-6:]
             )
 
             if nav <= 0:
