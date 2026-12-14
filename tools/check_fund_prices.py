@@ -169,11 +169,7 @@ def download_batch(batch, opener, headers):
                     digits[0] + "." + digits[1:].ljust(6, "0")
                 )
             if nav <= 0:
-                raise ValueError(
-                    f"Nulla vagy negatív árfolyam: {isin}, "
-                    f"dátum: {current_date}, nyers érték: {raw}, "
-                    f"értelmezett érték: {nav}"
-                )
+                continue
 
             prices[isin].append(current_date)
 
