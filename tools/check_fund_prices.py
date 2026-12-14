@@ -152,7 +152,7 @@ def download_batch(batch, opener, headers):
                 if character.isdigit()
             )
 
-            if not digits or len(digits) > 7:
+            if not digits or len(digits) > 12:
                 raise ValueError(
                     f"Nem megfelelő árfolyam: {isin}, "
                     f"{current_date}, {raw}"
