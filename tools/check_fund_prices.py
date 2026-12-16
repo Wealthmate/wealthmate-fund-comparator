@@ -152,7 +152,7 @@ def download_batch(batch, opener, headers):
                 if character.isdigit()
             )
 
-            if not digits or len(digits) > 12:
+            if not digits or len(digits) > 20:
                 raise ValueError(
                     f"Nem megfelelő árfolyam: {isin}, "
                     f"{current_date}, {raw}"
@@ -160,8 +160,7 @@ def download_batch(batch, opener, headers):
 
             if (
                 raw.count(",") == 1
-                and len(raw.split(",")[0]) <= 2
-                and len(raw.split(",")[1]) == 6
+                and len(raw.split(",")[1]) in (6, 12)
             ):
                 nav = float(raw.replace(",", "."))
             else:
