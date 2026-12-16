@@ -1,1 +1,32 @@
 
+name: Build 445 Funds Preview
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build 445 funds preview
+        run: python tools/build_funds_445_preview.py
+
+      - name: Upload preview JSON
+        uses: actions/upload-artifact@v4
+        with:
+          name: funds-445-preview
+          path: data/funds_445_preview.json
+          if-no-files-found: error
+
