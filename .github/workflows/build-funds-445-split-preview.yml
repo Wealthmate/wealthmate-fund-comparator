@@ -1,0 +1,34 @@
+
+name: Build 445 Funds Split Preview
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build split 445 funds preview
+        run: python tools/build_funds_445_split_preview.py
+
+      - name: Upload split preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: funds-445-split-preview
+          path: |
+            data/funds_445_split_preview.json
+            data/funds_445_preview/history/
+          if-no-files-found: error
+          retention-days: 7
