@@ -358,7 +358,7 @@ def main():
                         history, 5, annualized=True
                     )
                 },
-                "historyFile": f"history/{isin}.json"
+                "historyFile": f"funds_445_preview/history/{isin}.json"
             })
 
         print(
