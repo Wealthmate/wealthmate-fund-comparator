@@ -1,7 +1,7 @@
 
-const DATA_URL = "data/funds_445_split_preview.json";
+const DATA_URL = "preview445/funds_445_split_preview.json";
 const MAX_FUNDS = 10;
-const HISTORY_BASE = "data/";
+const HISTORY_BASE = "preview445/";
 
 let data = null;
 let chart = null;
