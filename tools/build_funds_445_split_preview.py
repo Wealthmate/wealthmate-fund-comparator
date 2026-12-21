@@ -50,46 +50,29 @@ def convert_nav(raw):
     if not raw:
         return None
 
-    # Új formátum: egy tizedesvessző, mögötte 6 vagy 12 számjegy.
-    if raw.count(",") == 1:
-        left, right = raw.split(",")
-
-        if left.isdigit() and right.isdigit() and len(right) in (6, 12):
-            nav = Decimal(left + "." + right)
-
-        else:
-            raise ValueError(
-                f"Nem egyértelmű árfolyamformátum: {raw}"
-            )
-
-    # Régi BAMOSZ-formátum: például 2,028,675.
-    elif raw.count(",") == 2:
-        parts = raw.split(",")
-
-        if not all(part.isdigit() for part in parts):
-            raise ValueError(
-                f"Nem megfelelő árfolyam: {raw}"
-            )
-
-        digits = "".join(parts)
-
-        if len(digits) < 2 or len(digits) > 20:
-            raise ValueError(
-                f"Nem megfelelő árfolyam: {raw}"
-            )
-
-        nav = Decimal(digits[0] + "." + digits[1:].ljust(6, "0"))
-
-    else:
+    if raw.count(",") != 1:
         raise ValueError(
             f"Nem támogatott árfolyamformátum: {raw}"
         )
+
+    left, right = raw.split(",")
+
+    if not left.isdigit() or not right.isdigit():
+        raise ValueError(
+            f"Nem megfelelő árfolyam: {raw}"
+        )
+
+    if len(right) > 12:
+        raise ValueError(
+            f"Túl sok tizedesjegy: {raw}"
+        )
+
+    nav = Decimal(left + "." + right)
 
     if nav <= 0:
         return None
 
     return nav
-
 
 def anniversary(d, years):
     try:
