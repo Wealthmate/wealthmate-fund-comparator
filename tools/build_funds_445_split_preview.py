@@ -155,8 +155,8 @@ def download_batch(batch, opener, headers):
         csv_bytes = response.read()
 
     csv_text = csv_bytes.decode("iso-8859-2")
-    print("BAMOSZ CSV MINTA:", rows[date_header_index + 1:date_header_index + 6])
     rows = list(csv.reader(StringIO(csv_text)))
+    print("BAMOSZ CSV ELEJE:", rows[:25])
 
     if len(rows) < 6:
         raise ValueError(
