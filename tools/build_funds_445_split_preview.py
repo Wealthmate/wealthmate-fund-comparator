@@ -155,6 +155,7 @@ def download_batch(batch, opener, headers):
         csv_bytes = response.read()
 
     csv_text = csv_bytes.decode("iso-8859-2")
+    print("BAMOSZ CSV MINTA:", rows[date_header_index + 1:date_header_index + 6])
     rows = list(csv.reader(StringIO(csv_text)))
 
     if len(rows) < 6:
@@ -192,7 +193,12 @@ def download_batch(batch, opener, headers):
         raise ValueError(
             "Nem található az árfolyamtáblázat fejléce."
         )
-
+        
+    print(
+        "BAMOSZ CSV MINTA:",
+        rows[date_header_index + 1:date_header_index + 6]
+    )
+    
     prices = {
         isin: {}
         for isin in downloaded_isins
