@@ -50,24 +50,33 @@ def convert_nav(raw):
     if not raw:
         return None
 
-    if raw.count(",") != 1:
+    if raw.count(",") == 0:
+        if not raw.isdigit():
+            raise ValueError(
+                f"Nem megfelelő árfolyam: {raw}"
+            )
+
+        nav = Decimal(raw)
+
+    elif raw.count(",") == 1:
+        left, right = raw.split(",")
+
+        if not left.isdigit() or not right.isdigit():
+            raise ValueError(
+                f"Nem megfelelő árfolyam: {raw}"
+            )
+
+        if len(right) > 12:
+            raise ValueError(
+                f"Túl sok tizedesjegy: {raw}"
+            )
+
+        nav = Decimal(left + "." + right)
+
+    else:
         raise ValueError(
             f"Nem támogatott árfolyamformátum: {raw}"
         )
-
-    left, right = raw.split(",")
-
-    if not left.isdigit() or not right.isdigit():
-        raise ValueError(
-            f"Nem megfelelő árfolyam: {raw}"
-        )
-
-    if len(right) > 12:
-        raise ValueError(
-            f"Túl sok tizedesjegy: {raw}"
-        )
-
-    nav = Decimal(left + "." + right)
 
     if nav <= 0:
         return None
@@ -156,7 +165,6 @@ def download_batch(batch, opener, headers):
 
     csv_text = csv_bytes.decode("iso-8859-2")
     rows = list(csv.reader(StringIO(csv_text)))
-    print("BAMOSZ CSV ELEJE:", rows[:25])
 
     if len(rows) < 6:
         raise ValueError(
