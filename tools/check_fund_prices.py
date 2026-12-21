@@ -147,25 +147,36 @@ def download_batch(batch, opener, headers):
             if not raw:
                 continue
 
-            digits = "".join(
-                character for character in raw
-                if character.isdigit()
-            )
+            if raw.count(",") == 0:
+                if not raw.isdigit():
+                    raise ValueError(
+                        f"Nem megfelelő árfolyam: {isin}, "
+                        f"{current_date}, {raw}"
+                    )
 
-            if not digits or len(digits) > 20:
-                raise ValueError(
-                    f"Nem megfelelő árfolyam: {isin}, "
-                    f"{current_date}, {raw}"
-                )
+                nav = float(raw)
 
-            if (
-                raw.count(",") == 1
-                and len(raw.split(",")[1]) in (6, 12)
-            ):
-                nav = float(raw.replace(",", "."))
+            elif raw.count(",") == 1:
+                left, right = raw.split(",")
+
+                if not left.isdigit() or not right.isdigit():
+                    raise ValueError(
+                        f"Nem megfelelő árfolyam: {isin}, "
+                        f"{current_date}, {raw}"
+                    )
+
+                if len(right) > 12:
+                    raise ValueError(
+                        f"Túl sok tizedesjegy: {isin}, "
+                        f"{current_date}, {raw}"
+                    )
+
+                nav = float(left + "." + right)
+
             else:
-                nav = float(
-                    digits[0] + "." + digits[1:].ljust(6, "0")
+                raise ValueError(
+                    f"Nem támogatott árfolyamformátum: "
+                    f"{isin}, {current_date}, {raw}"
                 )
             if nav <= 0:
                 continue
