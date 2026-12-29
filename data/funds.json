@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026.12.27.",
-  "asOf": "2026-12-22",
+  "updatedAt": "2026.12.29.",
+  "asOf": "2026-12-23",
   "mode": "live",
   "source": "BAMOSZ export – Accorde Alapkezelő",
   "funds": [
@@ -10,12 +10,12 @@
       "currency": "HUF",
       "category": "Abszolút hozamú",
       "launchDate": "2016/02/16",
-      "latestNav": 2.4143,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.418121,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 10.287484,
-        "threeYearAnnualized": 14.260869,
-        "fiveYearAnnualized": 16.720583
+        "oneYear": 10.45194,
+        "threeYearAnnualized": 14.307155,
+        "fiveYearAnnualized": 16.829749
       },
       "history": [
         {
@@ -10857,6 +10857,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.4143
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.418121
         }
       ]
     },
@@ -10866,10 +10870,10 @@
       "currency": "EUR",
       "category": "Abszolút hozamú",
       "launchDate": "2024/12/13",
-      "latestNav": 1.207513,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.209398,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 7.165596,
+        "oneYear": 7.344415,
         "threeYearAnnualized": null,
         "fiveYearAnnualized": null
       },
@@ -12881,6 +12885,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.207513
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.209398
         }
       ]
     },
@@ -12890,11 +12898,11 @@
       "currency": "USD",
       "category": "Abszolút hozamú",
       "launchDate": "2022/11/28",
-      "latestNav": 1.642615,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.645146,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 8.677372,
-        "threeYearAnnualized": 12.355227,
+        "oneYear": 8.841945,
+        "threeYearAnnualized": 12.400902,
         "fiveYearAnnualized": null
       },
       "history": [
@@ -16961,6 +16969,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.642615
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.645146
         }
       ]
     },
@@ -16970,10 +16982,10 @@
       "currency": "HUF",
       "category": "Részvény",
       "launchDate": "2025/07/15",
-      "latestNav": 1.16096,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.171299,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 9.760513,
+        "oneYear": 9.563756,
         "threeYearAnnualized": null,
         "fiveYearAnnualized": null
       },
@@ -18421,6 +18433,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.16096
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.171299
         }
       ]
     },
@@ -18430,12 +18446,12 @@
       "currency": "EUR",
       "category": "Részvény",
       "launchDate": "2021/01/28",
-      "latestNav": 1.758064,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.773506,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 17.077277,
-        "threeYearAnnualized": 16.0679,
-        "fiveYearAnnualized": 8.192868
+        "oneYear": 18.079521,
+        "threeYearAnnualized": 16.390541,
+        "fiveYearAnnualized": 8.196682
       },
       "history": [
         {
@@ -24225,6 +24241,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.758064
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.773506
         }
       ]
     },
@@ -24234,12 +24254,12 @@
       "currency": "USD",
       "category": "Részvény",
       "launchDate": "2021/01/28",
-      "latestNav": 2.046729,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.06484,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 18.033011,
-        "threeYearAnnualized": 19.665678,
-        "fiveYearAnnualized": 11.354587
+        "oneYear": 18.414782,
+        "threeYearAnnualized": 19.997564,
+        "fiveYearAnnualized": 11.35883
       },
       "history": [
         {
@@ -30025,6 +30045,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.046729
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.06484
         }
       ]
     },
@@ -30034,11 +30058,11 @@
       "currency": "HUF",
       "category": "Abszolút hozamú",
       "launchDate": "2022/05/02",
-      "latestNav": 1.59733,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.597679,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 8.221876,
-        "threeYearAnnualized": 8.396414,
+        "oneYear": 8.226897,
+        "threeYearAnnualized": 8.396332,
         "fiveYearAnnualized": null
       },
       "history": [
@@ -34697,6 +34721,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.59733
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.597679
         }
       ]
     },
@@ -34706,8 +34734,8 @@
       "currency": "HUF",
       "category": "Vegyes/Kiegyensúlyozott",
       "launchDate": "2026/10/08",
-      "latestNav": 0.974698,
-      "latestDate": "2026-12-22",
+      "latestNav": 0.983385,
+      "latestDate": "2026-12-23",
       "returns": {
         "oneYear": null,
         "threeYearAnnualized": null,
@@ -34909,6 +34937,10 @@
         {
           "date": "2026-12-22",
           "nav": 0.974698
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 0.983385
         }
       ]
     },
@@ -34918,8 +34950,8 @@
       "currency": "EUR",
       "category": "Vegyes/Kiegyensúlyozott",
       "launchDate": "2026/10/08",
-      "latestNav": 0.971052,
-      "latestDate": "2026-12-22",
+      "latestNav": 0.979449,
+      "latestDate": "2026-12-23",
       "returns": {
         "oneYear": null,
         "threeYearAnnualized": null,
@@ -35121,6 +35153,10 @@
         {
           "date": "2026-12-22",
           "nav": 0.971052
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 0.979449
         }
       ]
     },
@@ -35130,8 +35166,8 @@
       "currency": "USD",
       "category": "Vegyes/Kiegyensúlyozott",
       "launchDate": "2026/10/08",
-      "latestNav": 0.971804,
-      "latestDate": "2026-12-22",
+      "latestNav": 0.979616,
+      "latestDate": "2026-12-23",
       "returns": {
         "oneYear": null,
         "threeYearAnnualized": null,
@@ -35333,6 +35369,10 @@
         {
           "date": "2026-12-22",
           "nav": 0.971804
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 0.979616
         }
       ]
     },
@@ -35342,12 +35382,12 @@
       "currency": "HUF",
       "category": "Vegyes/Kiegyensúlyozott",
       "launchDate": "2019/01/21",
-      "latestNav": 2.061862,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.075165,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 7.581901,
-        "threeYearAnnualized": 13.331571,
-        "fiveYearAnnualized": 13.920736
+        "oneYear": 7.873124,
+        "threeYearAnnualized": 13.561551,
+        "fiveYearAnnualized": 14.054582
       },
       "history": [
         {
@@ -43273,6 +43313,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.061862
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.075165
         }
       ]
     },
@@ -43282,12 +43326,12 @@
       "currency": "EUR",
       "category": "Vegyes/Kiegyensúlyozott",
       "launchDate": "2019/01/21",
-      "latestNav": 1.571563,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.581726,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 4.479855,
-        "threeYearAnnualized": 10.744476,
-        "fiveYearAnnualized": 8.704706
+        "oneYear": 4.848735,
+        "threeYearAnnualized": 10.972089,
+        "fiveYearAnnualized": 8.830392
       },
       "history": [
         {
@@ -51213,6 +51257,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.571563
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.581726
         }
       ]
     },
@@ -51222,11 +51270,11 @@
       "currency": "USD",
       "category": "Vegyes/Kiegyensúlyozott",
       "launchDate": "2022/09/08",
-      "latestNav": 1.793617,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.805291,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 6.542538,
-        "threeYearAnnualized": 12.315059,
+        "oneYear": 6.909188,
+        "threeYearAnnualized": 12.546012,
         "fiveYearAnnualized": null
       },
       "history": [
@@ -55517,6 +55565,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.793617
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.805291
         }
       ]
     },
@@ -55526,12 +55578,12 @@
       "currency": "HUF",
       "category": "Abszolút hozamú",
       "launchDate": "2016/03/02",
-      "latestNav": 2.042717,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.045627,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 9.505399,
-        "threeYearAnnualized": 10.990228,
-        "fiveYearAnnualized": 12.287802
+        "oneYear": 9.52008,
+        "threeYearAnnualized": 11.032293,
+        "fiveYearAnnualized": 12.299473
       },
       "history": [
         {
@@ -66329,6 +66381,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.042717
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.045627
         }
       ]
     },
@@ -66338,12 +66394,12 @@
       "currency": "EUR",
       "category": "Abszolút hozamú",
       "launchDate": "2016/03/02",
-      "latestNav": 1.421525,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.423502,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 5.658404,
-        "threeYearAnnualized": 6.939286,
-        "fiveYearAnnualized": 5.611278
+        "oneYear": 5.681711,
+        "threeYearAnnualized": 6.982239,
+        "fiveYearAnnualized": 5.619679
       },
       "history": [
         {
@@ -77141,6 +77197,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.421525
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.423502
         }
       ]
     },
@@ -77150,12 +77210,12 @@
       "currency": "USD",
       "category": "Abszolút hozamú",
       "launchDate": "2016/03/02",
-      "latestNav": 1.721524,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.724009,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 7.413185,
-        "threeYearAnnualized": 8.96679,
-        "fiveYearAnnualized": 7.531977
+        "oneYear": 7.434571,
+        "threeYearAnnualized": 9.010602,
+        "fiveYearAnnualized": 7.541979
       },
       "history": [
         {
@@ -87833,6 +87893,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.721524
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.724009
         }
       ]
     },
@@ -87842,12 +87906,12 @@
       "currency": "HUF",
       "category": "Részvény",
       "launchDate": "2017/02/02",
-      "latestNav": 4.775219,
-      "latestDate": "2026-12-22",
+      "latestNav": 4.775389,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 25.847229,
-        "threeYearAnnualized": 25.2513,
-        "fiveYearAnnualized": 21.339072
+        "oneYear": 23.782661,
+        "threeYearAnnualized": 25.22708,
+        "fiveYearAnnualized": 21.093665
       },
       "history": [
         {
@@ -97501,6 +97565,10 @@
         {
           "date": "2026-12-22",
           "nav": 4.775219
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 4.775389
         }
       ]
     },
@@ -97510,12 +97578,12 @@
       "currency": "EUR",
       "category": "Részvény",
       "launchDate": "2017/02/02",
-      "latestNav": 4.175436,
-      "latestDate": "2026-12-22",
+      "latestNav": 4.159314,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 33.350111,
-        "threeYearAnnualized": 29.726189,
-        "fiveYearAnnualized": 19.008261
+        "oneYear": 31.948554,
+        "threeYearAnnualized": 29.528466,
+        "fiveYearAnnualized": 18.674196
       },
       "history": [
         {
@@ -107169,6 +107237,10 @@
         {
           "date": "2026-12-22",
           "nav": 4.175436
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 4.159314
         }
       ]
     },
@@ -107178,12 +107250,12 @@
       "currency": "HUF",
       "category": "Részvény",
       "launchDate": "2017/02/02",
-      "latestNav": 5.22104,
-      "latestDate": "2026-12-22",
+      "latestNav": 5.221354,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 27.004236,
-        "threeYearAnnualized": 26.233688,
-        "fiveYearAnnualized": 22.355857
+        "oneYear": 24.920366,
+        "threeYearAnnualized": 26.20941,
+        "fiveYearAnnualized": 22.108377
       },
       "history": [
         {
@@ -116837,6 +116909,10 @@
         {
           "date": "2026-12-22",
           "nav": 5.22104
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 5.221354
         }
       ]
     },
@@ -116846,11 +116922,11 @@
       "currency": "EUR",
       "category": "Abszolút hozamú",
       "launchDate": "2023/05/08",
-      "latestNav": 1.192937,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.192912,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 0.793293,
-        "threeYearAnnualized": 4.26975,
+        "oneYear": 0.786667,
+        "threeYearAnnualized": 4.265049,
         "fiveYearAnnualized": null
       },
       "history": [
@@ -120481,6 +120557,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.192937
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.192912
         }
       ]
     },
@@ -120490,12 +120570,12 @@
       "currency": "HUF",
       "category": "Abszolút hozamú",
       "launchDate": "2016/02/16",
-      "latestNav": 2.148955,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.15369,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 10.863281,
-        "threeYearAnnualized": 11.213469,
-        "fiveYearAnnualized": 12.377444
+        "oneYear": 10.862998,
+        "threeYearAnnualized": 11.284216,
+        "fiveYearAnnualized": 12.429386
       },
       "history": [
         {
@@ -131337,6 +131417,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.148955
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.15369
         }
       ]
     },
@@ -131346,12 +131430,12 @@
       "currency": "EUR",
       "category": "Abszolút hozamú",
       "launchDate": "2018/11/29",
-      "latestNav": 1.495181,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.498423,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 7.142954,
-        "threeYearAnnualized": 7.506346,
-        "fiveYearAnnualized": 6.45888
+        "oneYear": 7.134441,
+        "threeYearAnnualized": 7.576806,
+        "fiveYearAnnualized": 6.506027
       },
       "history": [
         {
@@ -139413,6 +139497,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.495181
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.498423
         }
       ]
     },
@@ -139422,12 +139510,12 @@
       "currency": "HUF",
       "category": "Abszolút hozamú",
       "launchDate": "2020/07/01",
-      "latestNav": 2.094818,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.099265,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 11.673656,
-        "threeYearAnnualized": 12.125363,
-        "fiveYearAnnualized": 13.298646
+        "oneYear": 11.658162,
+        "threeYearAnnualized": 12.192853,
+        "fiveYearAnnualized": 13.348675
       },
       "history": [
         {
@@ -145929,6 +146017,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.094818
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.099265
         }
       ]
     },
@@ -145938,12 +146030,12 @@
       "currency": "HUF",
       "category": "Abszolút hozamú",
       "launchDate": "2016/08/08",
-      "latestNav": 1.892018,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.897844,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 9.963454,
-        "threeYearAnnualized": 12.19815,
-        "fiveYearAnnualized": 11.007373
+        "oneYear": 10.127324,
+        "threeYearAnnualized": 12.30128,
+        "fiveYearAnnualized": 11.045838
       },
       "history": [
         {
@@ -156305,6 +156397,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.892018
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.897844
         }
       ]
     },
@@ -156314,12 +156410,12 @@
       "currency": "EUR",
       "category": "Abszolút hozamú",
       "launchDate": "2020/07/01",
-      "latestNav": 1.430206,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.434429,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 6.504634,
-        "threeYearAnnualized": 8.802282,
-        "fiveYearAnnualized": 5.307619
+        "oneYear": 6.664064,
+        "threeYearAnnualized": 8.900767,
+        "fiveYearAnnualized": 5.353681
       },
       "history": [
         {
@@ -162821,6 +162917,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.430206
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.434429
         }
       ]
     },
@@ -162830,8 +162930,8 @@
       "currency": "USD",
       "category": "Abszolút hozamú",
       "launchDate": "2026/04/23",
-      "latestNav": 1.032664,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.036216,
+      "latestDate": "2026-12-23",
       "returns": {
         "oneYear": null,
         "threeYearAnnualized": null,
@@ -163509,6 +163609,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.032664
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.036216
         }
       ]
     },
@@ -163518,12 +163622,12 @@
       "currency": "HUF",
       "category": "Abszolút hozamú",
       "launchDate": "2020/07/01",
-      "latestNav": 1.996173,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.00226,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 10.819387,
-        "threeYearAnnualized": 12.831567,
-        "fiveYearAnnualized": 11.753316
+        "oneYear": 10.991068,
+        "threeYearAnnualized": 12.933578,
+        "fiveYearAnnualized": 11.790878
       },
       "history": [
         {
@@ -170025,6 +170129,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.996173
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.00226
         }
       ]
     },
@@ -170034,12 +170142,12 @@
       "currency": "HUF",
       "category": "Részvény",
       "launchDate": "2019/07/01",
-      "latestNav": 2.762013,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.75973,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 11.750588,
-        "threeYearAnnualized": 23.242861,
-        "fiveYearAnnualized": 24.100394
+        "oneYear": 10.369113,
+        "threeYearAnnualized": 23.185464,
+        "fiveYearAnnualized": 23.792448
       },
       "history": [
         {
@@ -177357,6 +177465,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.762013
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.75973
         }
       ]
     },
@@ -177366,12 +177478,12 @@
       "currency": "EUR",
       "category": "Részvény",
       "launchDate": "2019/07/01",
-      "latestNav": 2.784515,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.771373,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 18.3509,
-        "threeYearAnnualized": 25.496751,
-        "fiveYearAnnualized": 24.893179
+        "oneYear": 17.652605,
+        "threeYearAnnualized": 25.273293,
+        "fiveYearAnnualized": 24.478698
       },
       "history": [
         {
@@ -184689,6 +184801,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.784515
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.771373
         }
       ]
     },
@@ -184698,12 +184814,12 @@
       "currency": "HUF",
       "category": "Részvény",
       "launchDate": "2019/07/01",
-      "latestNav": 2.978109,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.975721,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 12.781954,
-        "threeYearAnnualized": 24.118058,
-        "fiveYearAnnualized": 25.140572
+        "oneYear": 11.387481,
+        "threeYearAnnualized": 24.060475,
+        "fiveYearAnnualized": 24.83
       },
       "history": [
         {
@@ -192021,6 +192137,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.978109
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.975721
         }
       ]
     },
@@ -192030,11 +192150,11 @@
       "currency": "EUR",
       "category": "Kötvény/Rövid kötvény",
       "launchDate": "2022/12/08",
-      "latestNav": 1.080335,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.080428,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 0.865211,
-        "threeYearAnnualized": 1.910137,
+        "oneYear": 0.952219,
+        "threeYearAnnualized": 1.9113,
         "fiveYearAnnualized": null
       },
       "history": [
@@ -196073,6 +196193,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.080335
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.080428
         }
       ]
     },
@@ -196082,11 +196206,11 @@
       "currency": "HUF",
       "category": "Kötvény/Rövid kötvény",
       "launchDate": "2022/09/12",
-      "latestNav": 1.364425,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.364733,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 4.8809,
-        "threeYearAnnualized": 5.471191,
+        "oneYear": 4.87773,
+        "threeYearAnnualized": 5.473996,
         "fiveYearAnnualized": null
       },
       "history": [
@@ -200369,6 +200493,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.364425
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.364733
         }
       ]
     },
@@ -200378,12 +200506,12 @@
       "currency": "USD",
       "category": "Kötvény/Rövid kötvény",
       "launchDate": "2018/06/19",
-      "latestNav": 1.188678,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.188603,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 2.234018,
-        "threeYearAnnualized": 3.528399,
-        "fiveYearAnnualized": 2.804964
+        "oneYear": 2.232052,
+        "threeYearAnnualized": 3.522951,
+        "fiveYearAnnualized": 2.802971
       },
       "history": [
         {
@@ -208629,6 +208757,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.188678
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.188603
         }
       ]
     },
@@ -208638,12 +208770,12 @@
       "currency": "HUF",
       "category": "Részvény",
       "launchDate": "2018/08/15",
-      "latestNav": 2.543059,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.572381,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 14.523576,
-        "threeYearAnnualized": 16.506853,
-        "fiveYearAnnualized": 14.569005
+        "oneYear": 15.792016,
+        "threeYearAnnualized": 16.93613,
+        "fiveYearAnnualized": 14.606387
       },
       "history": [
         {
@@ -216905,6 +217037,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.543059
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.572381
         }
       ]
     },
@@ -216914,12 +217050,12 @@
       "currency": "EUR",
       "category": "Részvény",
       "launchDate": "2018/08/15",
-      "latestNav": 2.215738,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.232805,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 21.32182,
-        "threeYearAnnualized": 18.642993,
-        "fiveYearAnnualized": 12.211164
+        "oneYear": 23.478368,
+        "threeYearAnnualized": 18.927955,
+        "fiveYearAnnualized": 12.16261
       },
       "history": [
         {
@@ -225181,6 +225317,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.215738
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.232805
         }
       ]
     },
@@ -225190,12 +225330,12 @@
       "currency": "HUF",
       "category": "Részvény",
       "launchDate": "2018/08/15",
-      "latestNav": 2.737787,
-      "latestDate": "2026-12-22",
+      "latestNav": 2.769422,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 15.573739,
-        "threeYearAnnualized": 17.393682,
-        "fiveYearAnnualized": 15.517958
+        "oneYear": 16.853791,
+        "threeYearAnnualized": 17.826372,
+        "fiveYearAnnualized": 15.555617
       },
       "history": [
         {
@@ -233457,6 +233597,10 @@
         {
           "date": "2026-12-22",
           "nav": 2.737787
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 2.769422
         }
       ]
     },
@@ -233466,12 +233610,12 @@
       "currency": "HUF",
       "category": "Részvény",
       "launchDate": "2016/04/04",
-      "latestNav": 1.920629,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.943775,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 8.980948,
-        "threeYearAnnualized": 12.549308,
-        "fiveYearAnnualized": 8.270764
+        "oneYear": 9.362183,
+        "threeYearAnnualized": 12.986933,
+        "fiveYearAnnualized": 8.34216
       },
       "history": [
         {
@@ -244153,6 +244297,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.920629
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.943775
         }
       ]
     },
@@ -244162,12 +244310,12 @@
       "currency": "EUR",
       "category": "Részvény",
       "launchDate": "2019/06/06",
-      "latestNav": 1.430499,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.437632,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 7.26927,
-        "threeYearAnnualized": 11.458919,
-        "fiveYearAnnualized": 3.504214
+        "oneYear": 8.013205,
+        "threeYearAnnualized": 11.632619,
+        "fiveYearAnnualized": 3.427653
       },
       "history": [
         {
@@ -251685,6 +251833,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.430499
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.437632
         }
       ]
     },
@@ -251694,12 +251846,12 @@
       "currency": "USD",
       "category": "Részvény",
       "launchDate": "2019/06/06",
-      "latestNav": 1.755782,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.764938,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 5.456299,
-        "threeYearAnnualized": 13.236023,
-        "fiveYearAnnualized": 7.06267
+        "oneYear": 5.644487,
+        "threeYearAnnualized": 13.419438,
+        "fiveYearAnnualized": 6.98687
       },
       "history": [
         {
@@ -259217,6 +259369,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.755782
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.764938
         }
       ]
     },
@@ -259226,11 +259382,11 @@
       "currency": "HUF",
       "category": "Részvény",
       "launchDate": "2022/07/21",
-      "latestNav": 1.97228,
-      "latestDate": "2026-12-22",
+      "latestNav": 1.981881,
+      "latestDate": "2026-12-23",
       "returns": {
-        "oneYear": 6.280891,
-        "threeYearAnnualized": 14.820539,
+        "oneYear": 6.318327,
+        "threeYearAnnualized": 14.991852,
         "fiveYearAnnualized": null
       },
       "history": [
@@ -263625,6 +263781,10 @@
         {
           "date": "2026-12-22",
           "nav": 1.97228
+        },
+        {
+          "date": "2026-12-23",
+          "nav": 1.981881
         }
       ]
     }
